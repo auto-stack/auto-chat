@@ -58,3 +58,7 @@ auto run -r vm
   ——本产品无 dark_mode 位（认证/会话/凭据隔离业务不含外观状态），静态
   light 保现默认语义；`use themes.themes: Auto` 注册收集链（C-11 合同）。
   Rust secure_hex 身份/凭据隔离原样。
+
+## ACE 桌面验收（auto-os/PLAN-064 B-A17）
+
+- 验收脚本：`python tests/ace_acceptance.py -v`（隔离 `CHAT_DATA_DIR` 下通过候选 `auto-ui-tool.exe --internal-vm-exec-ace` 验证合并进程内后端零链接错误、首屏与 `DoRegister` 交互状态及 `AUTO_UI_ENGINE=vm` 拒绝）。
